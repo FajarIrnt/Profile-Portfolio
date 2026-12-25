@@ -3,7 +3,7 @@
 I annotate image and video data and evaluate Indonesian text-to-speech (TTS) output. I live in Jakarta, Indonesia, and work remotely. I am available 40 hours per week.
 
 - Languages: Indonesian (native), English (intermediate)
-- Education: SMAN 32 Jakarta, Science, 2014–2017
+- Education: State Senior High School 32 Jakarta, Science Major, 2014–2017
 
 ## Problem / Task
 
